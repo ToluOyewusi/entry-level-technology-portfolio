@@ -2,37 +2,50 @@
 
 Welcome to my technology portfolio.
 
-I'm an aspiring technology professional based in London, 
-building practical skills across IT support, cybersecurity, 
-networking and cloud technologies.
+I'm an aspiring IT professional based in London, building practical experience across IT support, networking and cybersecurity, with the aim of developing my career towards cybersecurity.
 
-I hold a BTEC Level 3 qualification in IT and have completed 
-the Google Cybersecurity Professional Certificate.
+I hold a BTEC Level 3 qualification in IT and have completed the Google Cybersecurity Professional Certificate.
 
-This portfolio documents my practical learning, technical 
-projects and problem-solving exercises.
+This portfolio documents my practical learning through hands-on labs, troubleshooting exercises and realistic technical workflows. Each project aims to demonstrate how I approach problems, investigate issues, use technical tools, document findings and work towards solutions.
 
-## Technical Areas
+## Areas of Learning
 
-- IT Support and Troubleshooting
-- Cybersecurity and Security Operations
-- Networking Fundamentals
+- IT Support and Windows Troubleshooting
+- Networking and Connectivity
 - Identity and Access Management
-- Cloud Technologies
-- Technical Documentation
+- Microsoft 365 Administration
+- Cybersecurity and Security Operations
+- Endpoint Security and Vulnerability Management
+- Cloud Fundamentals and Security
 
 ## Projects
 
-Projects will be added as I complete practical exercises 
-and document my findings.
+### IT Support and Networking
 
-| Project | Area | Status |
-|---|---|---|
-| Windows Troubleshooting Lab | IT Support | Planned |
-| Active Directory Lab | IT Support / IAM | Planned |
-| Helpdesk Ticket Simulation | IT Operations | Planned |
-| Security Log Analysis | Cybersecurity / SOC | Planned |
-| Network Troubleshooting Lab | Networking | Planned |
+| Project | Status |
+|---|---|
+| Windows Troubleshooting and System Diagnostics | In progress |
+| Network Troubleshooting Lab | Planned |
+| Active Directory User and Access Management | Planned |
+| Microsoft 365 Administration and Support | Planned |
+| Helpdesk Ticket and Incident Management Simulation | Planned |
+
+### Cybersecurity
+
+| Project | Status |
+|---|---|
+| Windows Event Log Investigation | Planned |
+| Security Log Analysis | Planned |
+| Threat Detection and Incident Response | Planned |
+| Identity and Access Security | Planned |
+| Endpoint Security and Vulnerability Management | Planned |
+| SOC Investigation Workflow | Planned |
+
+### Cloud Technologies
+
+| Project | Status |
+|---|---|
+| Cloud Fundamentals and Security Lab | Planned |
 
 ## Certifications
 
@@ -40,14 +53,18 @@ and document my findings.
 
 ## Technical Skills
 
-- Windows troubleshooting
+- Windows troubleshooting and system diagnostics
 - Active Directory fundamentals
 - Microsoft 365
-- Linux command line fundamentals
-- Networking fundamentals
+- Networking fundamentals, including TCP/IP, DNS and DHCP
+- Linux command-line fundamentals
 - Python and SQL fundamentals
-- Security concepts and incident response fundamentals
+- Cybersecurity principles and incident response fundamentals
 
 ## Contact
 
 - LinkedIn: https://linkedin.com/in/tolu-oyewusi-467614378
+
+---
+
+*This portfolio is an ongoing record of my technical development. Projects and skills will be updated as I complete practical work and gain further experience.*
